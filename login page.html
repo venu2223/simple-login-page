@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            login page
+        </title>
+        <style>
+            body{
+                text-align: center;
+                align-items: center;
+                justify-content: center;
+                box-sizing: border-box;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-attachment: fixed;
+               
+                display: inline;
+                background-color: #e49ec2;
+                margin: 0;
+                padding: 0;
+                height: 100vh;
+                display: flex;
+
+                
+            }
+            .d1{
+                
+                
+                backdrop-filter:blur(10px);
+                padding:40px 30px;
+                border-radius: 20px;
+
+            
+                box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+                width:300px;
+                color: white;
+            }
+            button{
+                background-color:black;
+                color: white;
+                border-radius: 50px;
+                border: solid;
+                border: none;
+                width: 100%;
+                height: 50px;
+                margin-top: 30px;
+            }
+            .label{
+                width: 100%;
+                padding-top: 20px;
+                padding-bottom: 5px;
+                
+                display: inline;
+                margin: 0;
+                border:none;
+                background: none;
+                border-bottom: 1px solid white;
+                line-height: 1.2;
+                text-decoration-color: antiquewhite;
+            }
+            input::placeholder{
+                color: antiquewhite;
+            }
+            a{
+                
+                text-decoration: none;
+                color: rgb(56, 32, 45);
+            }
+            .indiv{
+                margin-top: 30px;
+                display: flex;
+                flex-direction: row;
+                word-spacing: 0%;
+            }
+            .fdiv{
+                margin-left: 20px;
+                padding-left: 50px;
+            }
+        </style>
+
+    </head>
+    <body>
+        <div class="d1">
+
+        <h2>Login Form</h2>
+        <div>
+        <input type="email" reqire placeholder="enter your email" class="label">
+        </div>
+        <div>
+        <input type="password" reqire placeholder="enter your password" class="label">
+        </div>
+        <div class="indiv">
+        <input type="checkbox">Remember me<a class="fdiv" style="margin-left: 20px;" href="#">forgot password?</a>
+        </div>
+        <div><button>Log in</button></div>
+        <div><p>don't have an account?<a href="#">register</a></p></div>
+        </div>
+    </body>
+</html>
